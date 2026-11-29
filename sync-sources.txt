@@ -4563,7 +4563,7 @@ bucket/duckdb.json, ScoopInstaller/Main, 1
 bucket/duckdns.json, ScoopInstaller/Extras, 1
 bucket/duckling.json, hoilc/scoop-lemon, 1
 bucket/duckscript.json, hoilc/scoop-lemon, 1
-bucket/duckstation-preview.json, Calinou/scoop-games, 1
+bucket/duckstation-preview.json, borger/scoop-emulators, 1
 bucket/duckstation.json, Calinou/scoop-games, 1
 bucket/dudesuite.json, ViCrack/scoop-bucket, 1
 bucket/duelyst.json, Calinou/scoop-games, 1
@@ -5778,6 +5778,7 @@ bucket/gitea-mcp-server.json, ScoopInstaller/Extras, 0
 bucket/gitea-mcp.json, hoilc/scoop-lemon, 0
 bucket/gitea-runner.json, ScoopInstaller/Main, 0
 bucket/gitea.json, ScoopInstaller/Main, 0
+bucket/gitember.json, hoilc/scoop-lemon, 0
 bucket/gitextensions.json, ScoopInstaller/Extras, 1
 bucket/github-beta.json, ScoopInstaller/Versions, 1
 bucket/github-copilot.json, ScoopInstaller/Extras, 1
@@ -5963,7 +5964,7 @@ bucket/goland.json, ScoopInstaller/Extras, 1
 bucket/golang.json, kiennq/scoop-misc, 0
 bucket/golangci-lint.json, ScoopInstaller/Main, 1
 bucket/golazo.json, hoilc/scoop-lemon, 1
-bucket/goldendict-ng.json, cc713/ownscoop, 1
+bucket/goldendict-ng.json, ivaquero/scoopet, 1
 bucket/goldendict.json, ScoopInstaller/Extras, 1
 bucket/golly.json, Calinou/scoop-games, 0
 bucket/gom-player-plus.json, mo-san/scoop-bucket, 0
@@ -9452,6 +9453,7 @@ bucket/openclcapsviewer.json, hoilc/scoop-lemon, 0
 bucket/openclonk.json, Calinou/scoop-games, 0
 bucket/openclosedriveeject.json, ScoopInstaller/Extras, 0
 bucket/opencode-desktop.json, ScoopInstaller/Extras, 1
+bucket/opencode-rune.json, batkiz/backit, 1
 bucket/opencode-x.json, kiennq/scoop-misc, 1
 bucket/opencode.json, ScoopInstaller/Main, 0
 bucket/opencode1-desktop.json, ScoopInstaller/Versions, 1
@@ -11477,7 +11479,7 @@ bucket/rovr.json, aliesbelik/poldi, 1
 bucket/roxctl.json, hoilc/scoop-lemon, 0
 bucket/royalts.json, hoilc/scoop-lemon, 0
 bucket/rozi.json, iquiw/scoop-bucket, 1
-bucket/rpcs3.json, borger/scoop-emulators, 1
+bucket/rpcs3.json, Calinou/scoop-games, 1
 bucket/rpg-cli.json, hoilc/scoop-lemon, 1
 bucket/rpgm-decrypt.json, cc713/ownscoop, 1
 bucket/rpgmakerdecrypter.json, hoilc/scoop-lemon, 1
@@ -12523,7 +12525,7 @@ bucket/steam-art-manager.json, Calinou/scoop-games, 1
 bucket/steam-authenticator.json, HUMORCE/nuke, 1
 bucket/steam-cloud-file-manager.json, hoilc/scoop-lemon, 1
 bucket/steam-desktop-authenticator.json, ScoopInstaller/Extras, 1
-bucket/steam-game-idler.json, Calinou/scoop-games, 1
+bucket/steam-game-idler.json, starise/Scoop-Gaming, 1
 bucket/steam-lancache-prefill.json, hoilc/scoop-lemon, 1
 bucket/steam-library-manager.json, ScoopInstaller/Extras, 1
 bucket/steam-lite.json, brian6932/dank-scoop, 1
