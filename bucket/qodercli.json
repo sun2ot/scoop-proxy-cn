@@ -1,12 +1,12 @@
 {
-  "version": "1.1.101",
+  "version": "1.1.103",
   "description": "Qoder AI CLI tool - Terminal-based AI assistant for code development.",
   "homepage": "https://qoder.com/cli",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://download.qoder.com/qodercli/releases/1.1.101/qodercli-windows-x64.zip",
-      "hash": "5fe69bea3db17c4194af07fd56b40ade28134b7e229fc828db0eeaffe8ee0171"
+      "url": "https://download.qoder.com/qodercli/releases/1.1.103/qodercli-windows-x64.zip",
+      "hash": "132148260aea6b5ff7679bea32e5cfb1c28a150ab31b60bf1f6a18a10f5d3865"
     }
   },
   "bin": "qodercli.exe",
