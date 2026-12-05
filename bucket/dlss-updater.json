@@ -1,22 +1,21 @@
 {
   "version": "5.2.1",
-  "description": "Update all the DLSS/XeSS DLLs for the games detected on your system.",
+  "description": "A tool that allows you to conveniently update all the DLSS/XeSS/FSR DLLs for the games detected on your system",
   "homepage": "https://github.com/Recol/DLSS-Updater",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": "https://ghproxy.085404.xyz/https://github.com/Recol/DLSS-Updater/releases/download/V5.2.1/DLSS.Updater.5.2.1.msi",
-      "extract_dir": "PFiles64\\DLSS Updater",
       "hash": "dd2fc948c4413cb30b88b8e6d579ff31631e658852efb917d5cf881f9f2237bb"
     }
   },
+  "extract_dir": "PFiles64\\DLSS Updater",
   "shortcuts": [
     [
       "DLSS_Updater.exe",
       "DLSS Updater"
     ]
   ],
-  "notes": "DLSS Updater is NOT portable.",
   "checkver": "github",
   "autoupdate": {
     "architecture": {

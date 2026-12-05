@@ -1,31 +1,31 @@
 {
-  "version": "0.51.0",
+  "version": "0.53.0",
   "description": "fastCRW is a fast, lightweight Firecrawl/Tavily alternative in Rust: web scraper, crawler and search API with an MCP server for AI agents.",
   "homepage": "https://fastcrw.com",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": [
-        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.51.0/crw-win32-x64.zip",
-        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.51.0/crw-mcp-win32-x64.zip",
-        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.51.0/crw-server-win32-x64.zip"
+        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.53.0/crw-win32-x64.zip",
+        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.53.0/crw-mcp-win32-x64.zip",
+        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.53.0/crw-server-win32-x64.zip"
       ],
       "hash": [
-        "349c9ffbf01290f0887ff427174b71aa4f12acde7c2e461bb1ea24fe62053798",
-        "2f4f0e12a37133aa728cbf56dd59a28b1a8979faf5dced103ebf12c014d9a9a1",
-        "23518c74f02ce267ddb1e9e2b170be4fc9935406d65b1d9a38862b119ea18eb6"
+        "8dec9e3be5845bbac6a7bc707fee0354ca5a1894c8ced4d2b94d658d6b245775",
+        "281acd4039ef4bbffbd203c83c40bfdb95bc5370ec72d0d2bb85be1c1a9e2d3d",
+        "b4c2269cd126468d47e74d63614473376557cd927a6beb04bd07a1a8d426a228"
       ]
     },
     "arm64": {
       "url": [
-        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.51.0/crw-win32-arm64.zip",
-        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.51.0/crw-mcp-win32-arm64.zip",
-        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.51.0/crw-server-win32-arm64.zip"
+        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.53.0/crw-win32-arm64.zip",
+        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.53.0/crw-mcp-win32-arm64.zip",
+        "https://ghproxy.085404.xyz/https://github.com/us/crw/releases/download/v0.53.0/crw-server-win32-arm64.zip"
       ],
       "hash": [
-        "5eeacc140cd446437d979b668edc2b63e58db33baab8fac118e0c10b1a2437d3",
-        "018965ab5fe489137486a72491722ba910a683738bc331b12c6794daa2bb654c",
-        "d419996fa57fae4b9cd72c5cf5cad4724e778ea177758408bcf31abbd6a4d144"
+        "3370afc6ba47d0c90e4262b06a40bd9a1fa970c9ba6d504679b7c1986c329932",
+        "a434953df779117571d000f26c925f74997ccef5f8a7f029ed6c3a8f53aaadb6",
+        "f8db8a2e26e8628771468e983174c92f15ca96afecaf67ca2cb8a6266aa98a9d"
       ]
     }
   },
