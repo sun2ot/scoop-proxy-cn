@@ -2859,6 +2859,7 @@ bucket/bifrost.json, ScoopInstaller/Extras, 1
 bucket/biglybt-np.json, ScoopInstaller/Nonportable, 1
 bucket/bigrats.json, dodorz/scoop, 0
 bucket/bili-cli-rs.json, DoveBoy/Apps, 1
+bucket/bili-cli.json, Weidows-projects/scoop-3rd, 1
 bucket/bili-music.json, Weidows-projects/scoop-3rd, 1
 bucket/bili23-downloader.json, ScoopInstaller/Extras, 1
 bucket/biliTickerBuy.json, Weidows-projects/scoop-3rd, 1
@@ -3153,6 +3154,7 @@ bucket/cactusviewer.json, ScoopInstaller/Extras, 1
 bucket/cadabra.json, hoilc/scoop-lemon, 1
 bucket/cadcraft.json, ScoopInstaller/Extras, 1
 bucket/caddy.json, ScoopInstaller/Main, 1
+bucket/caesium-clt.json, ScoopInstaller/Main, 1
 bucket/caesium-image-compressor.json, ScoopInstaller/Extras, 1
 bucket/caesium.json, ViCrack/scoop-bucket, 1
 bucket/caesiumclt.json, batkiz/backit, 1
@@ -3463,7 +3465,7 @@ bucket/clash-dashboard.json, everyx/scoop-bucket, 1
 bucket/clash-for-windows.json, amorphobia/siku, 0
 bucket/clash-mi.json, ivaquero/scoopet, 1
 bucket/clash-mini.json, DoveBoy/Apps, 1
-bucket/clash-nyanpasu-nightly.json, hu3rror/scoop-muggle, 1
+bucket/clash-nyanpasu-nightly.json, hoilc/scoop-lemon, 1
 bucket/clash-nyanpasu-portable.json, DoveBoy/Apps, 1
 bucket/clash-nyanpasu.json, ScoopInstaller/Extras, 1
 bucket/clash-party-portable.json, DoveBoy/Apps, 1
@@ -4570,7 +4572,7 @@ bucket/duckdb.json, ScoopInstaller/Main, 1
 bucket/duckdns.json, ScoopInstaller/Extras, 1
 bucket/duckling.json, hoilc/scoop-lemon, 1
 bucket/duckscript.json, hoilc/scoop-lemon, 1
-bucket/duckstation-preview.json, Calinou/scoop-games, 1
+bucket/duckstation-preview.json, borger/scoop-emulators, 1
 bucket/duckstation.json, Calinou/scoop-games, 1
 bucket/dudesuite.json, ViCrack/scoop-bucket, 1
 bucket/duelyst.json, Calinou/scoop-games, 1
@@ -4610,7 +4612,7 @@ bucket/dyad.json, ScoopInstaller/Extras, 1
 bucket/dyff.json, ScoopInstaller/Main, 1
 bucket/dynamorio.json, ScoopInstaller/Main, 1
 bucket/dynein.json, hoilc/scoop-lemon, 1
-bucket/dysk.json, brian6932/dank-scoop, 0
+bucket/dysk.json, ScoopInstaller/Main, 1
 bucket/dz6.json, ScoopInstaller/Extras, 1
 bucket/dzsalauncher.json, brian6932/dank-scoop, 0
 bucket/eSpeak.json, dodorz/scoop, 0
@@ -5827,6 +5829,7 @@ bucket/gitwig.json, aliesbelik/poldi, 1
 bucket/gk.json, ScoopInstaller/Main, 1
 bucket/gkd.json, DoveBoy/Apps, 1
 bucket/gke-policy.json, hoilc/scoop-lemon, 1
+bucket/glab-tui.json, ScoopInstaller/Extras, 1
 bucket/glab.json, ScoopInstaller/Main, 0
 bucket/glary-utilities.json, ScoopInstaller/Extras, 0
 bucket/glasskube.json, hoilc/scoop-lemon, 1
@@ -6475,6 +6478,7 @@ bucket/humble-cli.json, hoilc/scoop-lemon, 1
 bucket/humioctl.json, hoilc/scoop-lemon, 1
 bucket/hummingbird-nightly.json, hu3rror/scoop-muggle, 0
 bucket/hummingbird.json, hu3rror/scoop-muggle, 1
+bucket/huncrow.json, hoilc/scoop-lemon, 1
 bucket/hunk.json, ScoopInstaller/Main, 1
 bucket/hunspell.json, iquiw/scoop-bucket, 1
 bucket/hunt-and-peck.json, ScoopInstaller/Extras, 1
@@ -7276,6 +7280,7 @@ bucket/kiwi-for-gmail.json, ScoopInstaller/Extras, 0
 bucket/kiwix-tools.json, cc713/ownscoop, 0
 bucket/kiwix.json, ScoopInstaller/Extras, 0
 bucket/kl.json, aliesbelik/poldi, 1
+bucket/klakk.json, hoilc/scoop-lemon, 1
 bucket/klatexformula.json, ScoopInstaller/Extras, 0
 bucket/klog.json, hoilc/scoop-lemon, 1
 bucket/klogg.json, ScoopInstaller/Extras, 1
@@ -8283,7 +8288,7 @@ bucket/metrogit.json, ScoopInstaller/Extras, 1
 bucket/mfgtools.json, ScoopInstaller/Main, 1
 bucket/mftecmd.json, hoilc/scoop-lemon, 1
 bucket/mftexplorer.json, hoilc/scoop-lemon, 1
-bucket/mgba-dev.json, hermanjustnu/scoop-emulators, 0
+bucket/mgba-dev.json, Calinou/scoop-games, 0
 bucket/mgba.json, Calinou/scoop-games, 1
 bucket/mglahk.json, hoilc/scoop-lemon, 0
 bucket/mgtv.json, DoveBoy/Apps, 0
@@ -8609,6 +8614,7 @@ bucket/monkeysaudio.json, hoilc/scoop-lemon, 0
 bucket/mono.json, ScoopInstaller/Main, 0
 bucket/monochrome.json, hoilc/scoop-lemon, 0
 bucket/monokle.json, ScoopInstaller/Extras, 1
+bucket/monolith-gui.json, ScoopInstaller/Extras, 1
 bucket/monolith.json, ScoopInstaller/Main, 1
 bucket/mononoki.json, KnotUntied/scoop-fonts, 1
 bucket/montserrat-alternates.json, KnotUntied/scoop-fonts, 1
@@ -9028,7 +9034,7 @@ bucket/neverball.json, Calinou/scoop-games, 0
 bucket/new-isofile.json, amorphobia/siku, 1
 bucket/newLISP.json, dodorz/scoop, 0
 bucket/newer-tanooki.json, Calinou/scoop-games, 1
-bucket/newfiletime.json, ViCrack/scoop-bucket, 0
+bucket/newfiletime.json, echoiron/echo-scoop, 0
 bucket/newmove.json, dodorz/scoop, 0
 bucket/newrain-duplicate-photo-finder.json, hu3rror/scoop-muggle, 0
 bucket/newreleases.json, batkiz/backit, 1
@@ -9930,6 +9936,7 @@ bucket/phiola.json, naderi/scoop-bucket, 1
 bucket/phira.json, hoilc/scoop-lemon, 1
 bucket/pho.json, dodorz/scoop, 0
 bucket/phoenix-protector.json, ScoopInstaller/Extras, 1
+bucket/phoenixpe.json, hoilc/scoop-lemon, 1
 bucket/photocraft.json, ScoopInstaller/Extras, 1
 bucket/photodemon.json, ScoopInstaller/Extras, 1
 bucket/photoflare.json, ScoopInstaller/Extras, 1
@@ -10636,7 +10643,7 @@ bucket/ppee.json, hoilc/scoop-lemon, 0
 bucket/ppftpd.json, hoilc/scoop-lemon, 0
 bucket/pping.json, wzv5/ScoopBucket, 1
 bucket/ppink.json, ScoopInstaller/Extras, 1
-bucket/ppsspp-dev.json, borger/scoop-emulators, 0
+bucket/ppsspp-dev.json, Calinou/scoop-games, 0
 bucket/ppsspp.json, Calinou/scoop-games, 0
 bucket/pqcscan.json, hoilc/scoop-lemon, 1
 bucket/pqrs.json, hoilc/scoop-lemon, 1
@@ -13406,6 +13413,7 @@ bucket/tunwg.json, hoilc/scoop-lemon, 1
 bucket/tup.json, ScoopInstaller/Main, 0
 bucket/tura.json, ScoopInstaller/Extras, 1
 bucket/turbo-browser.json, hoilc/scoop-lemon, 0
+bucket/turbobench.json, hoilc/scoop-lemon, 1
 bucket/turbowarp.json, hoilc/scoop-lemon, 1
 bucket/turnedontimesview.json, ScoopInstaller/Nirsoft, 0
 bucket/tursi.json, jfut/scoop-jfut, 1
@@ -13649,6 +13657,7 @@ bucket/utorrent.json, kkzzhizhou/scoop-zapps, 0
 bucket/utpm.json, ScoopInstaller/Extras, 1
 bucket/utvideo.json, couleur-tweak-tips/utils, 1
 bucket/uu-remote.json, ygguorun/scoop-bucket, 0
+bucket/uulan.json, hoilc/scoop-lemon, 1
 bucket/uup-download-wizard-converter.json, hu3rror/scoop-muggle, 1
 bucket/uupmediacreator.json, hoilc/scoop-lemon, 1
 bucket/uuremote.json, ivaquero/scoopet, 0
