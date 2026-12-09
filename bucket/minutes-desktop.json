@@ -1,12 +1,12 @@
 {
-  "version": "0.39.0",
+  "version": "0.40.1",
   "description": "A local-first desktop app that transcribes meetings, calls, and voice memos on-device into markdown you own.",
   "homepage": "https://useminutes.app",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/silverstein/minutes/releases/download/v0.39.0/minutes-desktop-windows-x64.zip",
-      "hash": "38af45a66ea1f8a16af41d9d9c163b8c04981248c88501603a8b212f2954b556"
+      "url": "https://ghproxy.085404.xyz/https://github.com/silverstein/minutes/releases/download/v0.40.1/minutes-desktop-windows-x64.zip",
+      "hash": "304fe4e44c2aec7af61dbd60f29b79c0374c2d71b0716930c97aad37ee5e2105"
     }
   },
   "shortcuts": [
