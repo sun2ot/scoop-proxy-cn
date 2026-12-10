@@ -142,6 +142,7 @@ bucket/AltAppInstaller-Portable.json, ACooper81/scoop-apps, 1
 bucket/AmazonGames-UserInstall.json, ACooper81/scoop-apps, 0
 bucket/AmazonMusic-UserInstall.json, ACooper81/scoop-apps, 0
 bucket/AngryIPScanner-Portable.json, ACooper81/scoop-apps, 1
+bucket/AniCraft.json, dodorz/scoop, 1
 bucket/Anki-Install.json, ACooper81/scoop-apps, 1
 bucket/Anki-Portable.json, ACooper81/scoop-apps, 1
 bucket/AnonymousPro-NF-Mono.json, matthewjberger/scoop-nerd-fonts, 1
@@ -209,7 +210,7 @@ bucket/AutoUnlocker-Portable.json, ACooper81/scoop-apps, 1
 bucket/Autologon-Portable.json, ACooper81/scoop-apps, 0
 bucket/AutorunOrganizer-Install.json, ACooper81/scoop-apps, 0
 bucket/AutorunOrganizer-Portable.json, ACooper81/scoop-apps, 0
-bucket/Autoruns.json, kkzzhizhou/scoop-zapps, 0
+bucket/Autoruns.json, niheaven/scoop-sysinternals, 1
 bucket/AutumnBox.json, Weidows-projects/scoop-3rd, 1
 bucket/Avidemux-Portable.json, ACooper81/scoop-apps, 1
 bucket/AxGlyph.json, ygguorun/scoop-bucket, 0
@@ -797,6 +798,7 @@ bucket/IntelOneMono-NF-Propo.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/IntelOneMono-NF.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/IntelligentNavalGun.json, Darkatse/Scoop-KanColle, 1
 bucket/InterityDownloader.json, dodorz/scoop, 0
+bucket/Inviscid.json, dodorz/scoop, 1
 bucket/Iosevka-NF-Mono.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/Iosevka-NF-Propo.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/Iosevka-NF.json, matthewjberger/scoop-nerd-fonts, 1
@@ -935,6 +937,7 @@ bucket/LinkShellExtension-Install.json, ACooper81/scoop-apps, 0
 bucket/Lively-Wallpaper.json, Weidows-projects/scoop-3rd, 1
 bucket/LivelyWallpaper-Portable.json, ACooper81/scoop-apps, 1
 bucket/LobeHub.json, dodorz/scoop, 0
+bucket/LobsterAI.json, dodorz/scoop, 1
 bucket/LocaleEmulatorPlus.json, cc713/ownscoop, 1
 bucket/LockHunter-Portable.json, ACooper81/scoop-apps, 0
 bucket/LogiOptionsPlus-Install.json, ACooper81/scoop-apps, 0
@@ -1374,6 +1377,7 @@ bucket/R-Studio.json, kkzzhizhou/scoop-zapps, 1
 bucket/RAMExpect.json, kkzzhizhou/scoop-zapps, 0
 bucket/RDPWrapper-Portable.json, ACooper81/scoop-apps, 1
 bucket/RDPWrapperMod-Portable.json, ACooper81/scoop-apps, 1
+bucket/RENotepad.json, dodorz/scoop, 1
 bucket/RM-ATKtools.json, Weidows-projects/scoop-3rd, 1
 bucket/RRShare.json, dodorz/scoop, 0
 bucket/RSSGuard-Portable.json, ACooper81/scoop-apps, 1
@@ -1910,6 +1914,7 @@ bucket/Waveloom.json, dodorz/scoop, 1
 bucket/Waydir.json, dodorz/scoop, 1
 bucket/WazuhAgent-Install.json, ACooper81/scoop-apps, 0
 bucket/WeChat-Portable.json, Paxxs/Cluttered-bucket, 0
+bucket/Weavon.json, dodorz/scoop, 1
 bucket/WebCatalog-Portable.json, ACooper81/scoop-apps, 0
 bucket/WechatWork.json, kkzzhizhou/scoop-zapps, 1
 bucket/Wenquanyi-Microhei.json, matthewjberger/scoop-nerd-fonts, 0
@@ -2704,7 +2709,7 @@ bucket/badownloaderui.json, hoilc/scoop-lemon, 1
 bucket/baidu-net-disk.json, yuusakuri/scoop-bucket, 0
 bucket/baidudisk.json, akirco/aki-apps, 0
 bucket/baidunetdisk-cvp.json, SayCV/scoop-cvp, 1
-bucket/baidunetdisk.json, kkzzhizhou/scoop-zapps, 0
+bucket/baidunetdisk.json, amorphobia/siku, 0
 bucket/baidupcs-go.json, hoilc/scoop-lemon, 1
 bucket/baimiao-portable.json, SayCV/scoop-cvp, 0
 bucket/baka-mplayer.json, ScoopInstaller/Extras, 1
@@ -4468,7 +4473,7 @@ bucket/dottorrent-gui.json, ScoopInstaller/Extras, 1
 bucket/dottrace-api.json, ScoopInstaller/Main, 0
 bucket/dottrace-clt.json, ScoopInstaller/Main, 0
 bucket/dottrace.json, ScoopInstaller/Extras, 0
-bucket/doubao.json, akirco/aki-apps, 1
+bucket/doubao.json, dodorz/scoop, 0
 bucket/double-entry-generator.json, hoilc/scoop-lemon, 1
 bucket/double-finder.json, amorphobia/siku, 0
 bucket/doublecmd-beta.json, ScoopInstaller/Versions, 0
@@ -4572,7 +4577,7 @@ bucket/duckdb.json, ScoopInstaller/Main, 1
 bucket/duckdns.json, ScoopInstaller/Extras, 1
 bucket/duckling.json, hoilc/scoop-lemon, 1
 bucket/duckscript.json, hoilc/scoop-lemon, 1
-bucket/duckstation-preview.json, borger/scoop-emulators, 1
+bucket/duckstation-preview.json, Calinou/scoop-games, 1
 bucket/duckstation.json, Calinou/scoop-games, 1
 bucket/dudesuite.json, ViCrack/scoop-bucket, 1
 bucket/duelyst.json, Calinou/scoop-games, 1
@@ -4713,7 +4718,7 @@ bucket/efsdump.json, niheaven/scoop-sysinternals, 1
 bucket/egctl.json, hoilc/scoop-lemon, 1
 bucket/eget.json, ScoopInstaller/Extras, 1
 bucket/eglantine-pgo.json, hu3rror/scoop-muggle, 1
-bucket/eglantine.json, hu3rror/scoop-muggle, 1
+bucket/eglantine.json, Calinou/scoop-games, 1
 bucket/ego.json, aliesbelik/poldi, 1
 bucket/ehco.json, hoilc/scoop-lemon, 1
 bucket/eilmeldung.json, ScoopInstaller/Main, 1
@@ -5546,7 +5551,7 @@ bucket/gImageReader-Qt.json, dodorz/scoop, 1
 bucket/gactions.json, ScoopInstaller/Main, 0
 bucket/gacview.json, ScoopInstaller/Nirsoft, 0
 bucket/gajim-nightly.json, hoilc/scoop-lemon, 0
-bucket/gajim.json, hoilc/scoop-lemon, 0
+bucket/gajim.json, Deide/deide-bucket, 0
 bucket/galaxy-3ds-citra.json, borger/scoop-galaxy-integrations, 1
 bucket/galaxy-amazon.json, borger/scoop-galaxy-integrations, 1
 bucket/galaxy-blizzard.json, borger/scoop-galaxy-integrations, 1
@@ -5978,7 +5983,7 @@ bucket/goland.json, ScoopInstaller/Extras, 1
 bucket/golang.json, kiennq/scoop-misc, 0
 bucket/golangci-lint.json, ScoopInstaller/Main, 1
 bucket/golazo.json, hoilc/scoop-lemon, 1
-bucket/goldendict-ng.json, cc713/ownscoop, 1
+bucket/goldendict-ng.json, ivaquero/scoopet, 1
 bucket/goldendict.json, ScoopInstaller/Extras, 1
 bucket/golly.json, Calinou/scoop-games, 0
 bucket/gom-player-plus.json, mo-san/scoop-bucket, 0
@@ -6282,7 +6287,7 @@ bucket/hayabusa.json, ScoopInstaller/Main, 1
 bucket/hayagriva.json, hoilc/scoop-lemon, 0
 bucket/hayase.json, hoilc/scoop-lemon, 0
 bucket/haylxon.json, hoilc/scoop-lemon, 1
-bucket/hbuilderx.json, echoiron/echo-scoop, 0
+bucket/hbuilderx.json, ivaquero/scoopet, 0
 bucket/hc.json, naderi/scoop-bucket, 1
 bucket/hck.json, hoilc/scoop-lemon, 1
 bucket/hcl2json.json, hoilc/scoop-lemon, 1
@@ -7519,7 +7524,7 @@ bucket/lazytrivy.json, hoilc/scoop-lemon, 1
 bucket/lazyworktree.json, aliesbelik/poldi, 1
 bucket/lbry-desktop.json, chawyehsu/dorado, 1
 bucket/lbry.json, ScoopInstaller/Extras, 1
-bucket/lceda-pro.json, chawyehsu/dorado, 0
+bucket/lceda-pro.json, ivaquero/scoopet, 0
 bucket/lceda.json, ivaquero/scoopet, 0
 bucket/lcow.json, ScoopInstaller/Versions, 1
 bucket/ldap-admin.json, ScoopInstaller/Extras, 0
@@ -7700,7 +7705,7 @@ bucket/libvips.json, ScoopInstaller/Main, 1
 bucket/libwebp.json, ScoopInstaller/Main, 0
 bucket/libxml2.json, ScoopInstaller/Main, 0
 bucket/licecap.json, ScoopInstaller/Extras, 0
-bucket/lichii.json, borger/scoop-emulators, 1
+bucket/lichii.json, Calinou/scoop-games, 1
 bucket/lightbulb.json, ScoopInstaller/Extras, 1
 bucket/lightc-portable.json, DoveBoy/Apps, 1
 bucket/lightc.json, DoveBoy/Apps, 1
@@ -9355,7 +9360,7 @@ bucket/officeins.json, ScoopInstaller/Nirsoft, 0
 bucket/officetool-dotnet.json, kkzzhizhou/scoop-zapps, 0
 bucket/officetool.json, kkzzhizhou/scoop-zapps, 0
 bucket/officetoolplus-with-runtime.json, DoveBoy/Apps, 1
-bucket/officetoolplus.json, akirco/aki-apps, 1
+bucket/officetoolplus.json, naderi/scoop-bucket, 1
 bucket/offlineinsiderenroll.json, ScoopInstaller/Main, 1
 bucket/offlineregistryfinder.json, ScoopInstaller/Nirsoft, 0
 bucket/offlineregistryview.json, ScoopInstaller/Nirsoft, 0
@@ -11436,6 +11441,8 @@ bucket/riemann.json, hoilc/scoop-lemon, 1
 bucket/rife-ncnn-vulkan.json, ScoopInstaller/Extras, 1
 bucket/riff.json, ScoopInstaller/Extras, 1
 bucket/riftshare.json, hoilc/scoop-lemon, 1
+bucket/rig-nightly.json, cderv/r-bucket, 1
+bucket/rig-prerelease.json, cderv/r-bucket, 1
 bucket/rig.json, cderv/r-bucket, 1
 bucket/rigaya-nvenc.json, hoilc/scoop-lemon, 1
 bucket/rigaya-qsvenc.json, hoilc/scoop-lemon, 1
@@ -12012,7 +12019,7 @@ bucket/shadowsocksr-csharp.json, ScoopInstaller/Extras, 1
 bucket/shadowsocksr-hmbsbige-full.json, DoveBoy/Apps, 1
 bucket/shadowsocksr-hmbsbige.json, ScoopInstaller/Extras, 1
 bucket/shadowsocksrr.json, echoiron/echo-scoop, 1
-bucket/shadps4-dev.json, borger/scoop-emulators, 1
+bucket/shadps4-dev.json, Calinou/scoop-games, 1
 bucket/shadps4.json, borger/scoop-emulators, 1
 bucket/shandianshuo.json, dodorz/scoop, 0
 bucket/shanggu-mono-jp.json, hoilc/scoop-lemon, 1
@@ -13430,6 +13437,7 @@ bucket/tutuicmptunnel.json, hoilc/scoop-lemon, 1
 bucket/tuxedo.json, ScoopInstaller/Main, 1
 bucket/tuxguitar.json, ScoopInstaller/Extras, 0
 bucket/tuya.json, akirco/aki-apps, 0
+bucket/tvgate.json, amorphobia/siku, 1
 bucket/tweakpdf.json, hoilc/scoop-lemon, 0
 bucket/tweakpng.json, hoilc/scoop-lemon, 0
 bucket/tweakpower.json, dodorz/scoop, 0
@@ -14275,7 +14283,7 @@ bucket/windowstoolbox-head.json, beerpiss/scoop-bucket, 1
 bucket/windowstoolbox.json, beerpiss/scoop-bucket, 1
 bucket/windowsupdateshistoryviewer.json, kodybrown/scoop-nirsoft, 0
 bucket/windowtextextractor.json, ScoopInstaller/Extras, 1
-bucket/windowtop.json, ygguorun/scoop-bucket, 1
+bucket/windowtop.json, hoilc/scoop-lemon, 1
 bucket/windscribe-np.json, ScoopInstaller/Nonportable, 1
 bucket/windscribe.json, Homeland-Community/scoop, 1
 bucket/windsurf.json, ScoopInstaller/Extras, 0
@@ -15157,8 +15165,6 @@ scripts/manifest-script-references.Tests.ps1, hu3rror/scoop-muggle, 0
 scripts/mdk533/TOOLS.INI.templ, SayCV/scoop-cvp, 0
 scripts/mdk533/install-context.reg.templ, SayCV/scoop-cvp, 0
 scripts/mdk533/uninstall-context.reg, SayCV/scoop-cvp, 0
-scripts/meshmc/install-associations.reg, Calinou/scoop-games, 0
-scripts/meshmc/uninstall-associations.reg, Calinou/scoop-games, 0
 scripts/microchip-filterlab/install-filterlab.reg.templ, SayCV/scoop-cvp, 0
 scripts/microchip-filterlab/uninstall-filterlab.reg, SayCV/scoop-cvp, 0
 scripts/migrate-python-packages.ps1, TheRandomLabs/Scoop-Python, 0

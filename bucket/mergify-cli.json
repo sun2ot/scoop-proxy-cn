@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.6",
+  "version": "2026.12.9",
   "description": "The command-line tool for Mergify: stacked pull requests, CI insights, merge queue, scheduled freezes, and configuration management.",
   "homepage": "https://github.com/Mergifyio/mergify-cli",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/Mergifyio/mergify-cli/releases/download/2026.12.6/mergify-2026.12.6-x86_64-pc-windows-msvc.zip",
-      "hash": "58a2aaf23de569bad68d00d49959b2e39e4aa17e110ffa8adaacbcae23b39860"
+      "url": "https://ghproxy.085404.xyz/https://github.com/Mergifyio/mergify-cli/releases/download/2026.12.9/mergify-2026.12.9-x86_64-pc-windows-msvc.zip",
+      "hash": "2c74f482c11fb64dbf0bad51cf9408b77f16d879bd557fc87253248959657508"
     }
   },
   "bin": "mergify.exe",
