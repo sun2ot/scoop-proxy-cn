@@ -1,7 +1,7 @@
 {
   "version": "2.17.0",
-  "description": "A subdomain discovery tool that returns valid subdomains for websites, using passive online sources.",
-  "homepage": "https://github.com/projectdiscovery/subfinder",
+  "description": "Fast passive subdomain enumeration tool",
+  "homepage": "https://docs.projectdiscovery.io/opensource/subfinder/overview",
   "license": "MIT",
   "architecture": {
     "64bit": {
@@ -18,7 +18,9 @@
     }
   },
   "bin": "subfinder.exe",
-  "checkver": "github",
+  "checkver": {
+    "github": "https://github.com/projectdiscovery/subfinder"
+  },
   "autoupdate": {
     "architecture": {
       "64bit": {
