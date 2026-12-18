@@ -1,8 +1,11 @@
 {
   "version": "0.6.0",
-  "description": "A modern, simple TCP tunnel in Rust that exposes local ports to a remote server, bypassing standard NAT connection firewalls.",
-  "homepage": "https://github.com/ekzhang/bore",
+  "description": "A modern, simple TCP tunnel that exposes local ports to a remote server, bypassing standard NAT connection firewalls.",
+  "homepage": "http://bore.pub",
   "license": "MIT",
+  "suggest": {
+    "vcredist": "extras/vcredist2022"
+  },
   "architecture": {
     "64bit": {
       "url": "https://ghproxy.085404.xyz/https://github.com/ekzhang/bore/releases/download/v0.6.0/bore-v0.6.0-x86_64-pc-windows-msvc.zip",
@@ -14,7 +17,9 @@
     }
   },
   "bin": "bore.exe",
-  "checkver": "github",
+  "checkver": {
+    "github": "https://github.com/ekzhang/bore"
+  },
   "autoupdate": {
     "architecture": {
       "64bit": {
