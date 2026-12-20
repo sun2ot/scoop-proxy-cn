@@ -1,23 +1,23 @@
 {
-  "version": "3.7.166",
+  "version": "3.7.170",
   "description": "Unofficial fork of SumatraPDF, a document reader (PDF, EPUB, MOBI, and more) with improvements for Chinese ebooks, offline lookup, themes, and smart PDF dark mode.",
   "homepage": "https://github.com/dengxibo/sumatrapdf-plus",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.166/Sumatra.PDF.Plus.MainProgram+dictionary.zip",
-      "hash": "2d3ff0ed8e15afc10ed6aeed8c6d9cb4636d1595e4ef7ebd4e962ae0efcb5075"
+      "url": "https://ghproxy.085404.xyz/https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.170/Sumatra.PDF.Plus.MainProgram+dictionary.zip",
+      "hash": "63bb5030f5b0c110c2c3cc9f4edeffac91e62e2d2bcdcdd29e7b224f00e0cf64"
     }
   },
   "shortcuts": [
     [
-      "SumatraPDF.exe",
+      "SumatraPDF-Plus.exe",
       "Sumatra PDF Plus"
     ]
   ],
   "pre_install": [
     "if (!(Test-Path \"$persist_dir\\SumatraPDF-settings.txt\")) { Set-Content -Encoding ASCII -Path \"$dir\\SumatraPDF-settings.txt\" -Value 'CheckForUpdates = false' }",
-    "if (Test-Path \"$dir\\SumatraPDF.override.exe\") { Move-Item \"$dir\\SumatraPDF.override.exe\" \"$dir\\SumatraPDF.exe\" -Force }"
+    "if (Test-Path \"$dir\\SumatraPDF.override.exe\") { Move-Item \"$dir\\SumatraPDF.override.exe\" \"$dir\\SumatraPDF-Plus.exe\" -Force }"
   ],
   "persist": [
     "SumatraPDF-settings.txt",
