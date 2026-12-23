@@ -1,16 +1,16 @@
 {
-  "version": "2.15.688",
+  "version": "2.15.699",
   "description": "The commandline app for Files.com.",
   "homepage": "https://developers.files.com/cli/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/Files-com/files-cli/releases/download/v2.15.688/files-cli_windows_64bit.zip",
-      "hash": "5af04b69d16a1dc117361f9ca8f0dabbfac0109e4e61a97db132f417f492aebe"
+      "url": "https://ghproxy.085404.xyz/https://github.com/Files-com/files-cli/releases/download/v2.15.699/files-cli_windows_64bit.zip",
+      "hash": "eb49d95e35c6be5878d80108b10c4d6c838b04ad2b5a5aae9bb3dfabf9f23b3a"
     },
     "arm64": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/Files-com/files-cli/releases/download/v2.15.688/files-cli_windows_arm64.zip",
-      "hash": "d7f1740497f765c6b469d3ffc0e3d0ae615734121f12924f866cafe9318f283e"
+      "url": "https://ghproxy.085404.xyz/https://github.com/Files-com/files-cli/releases/download/v2.15.699/files-cli_windows_arm64.zip",
+      "hash": "821ec6b5a752661749dd09adf021f4f95814117f4a84d70139cf0e7a3a520e1d"
     }
   },
   "bin": "files-cli.exe",

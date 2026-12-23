@@ -1,22 +1,18 @@
 {
-  "version": "2.9.14",
+  "version": "2.9.17",
   "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable.",
   "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.14/CodexPlusPlus-2.9.14-windows-x64-setup.exe#/dl.7z",
-      "hash": "ab901243be9d8adfa29fe6369945551253775cc6cb901d94bbd1aea03db8988e"
+      "url": "https://ghproxy.085404.xyz/https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-windows-x64-setup.exe#/dl.7z",
+      "hash": "ac1f5500834c55a2fe76bb867256167ef1e99cf5a1ecebef9a5bbcd0bdecf0ab"
     }
   },
   "shortcuts": [
     [
       "codex-plus-plus.exe",
       "Codex++"
-    ],
-    [
-      "codex-plus-plus-manager.exe",
-      "Codex++ Manager"
     ]
   ],
   "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",

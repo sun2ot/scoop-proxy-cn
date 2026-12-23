@@ -1772,6 +1772,7 @@ bucket/TwinkleTray-Portable.json, ACooper81/scoop-apps, 1
 bucket/TwinkleTray.json, AkariiinMKII/Scoop4kariiin, 1
 bucket/TwomonUSB.json, kkzzhizhou/scoop-zapps, 1
 bucket/TypeAndRun.json, dodorz/scoop, 1
+bucket/TypeDown.json, dodorz/scoop, 1
 bucket/Typewriter-Nocturne.json, dodorz/scoop, 1
 bucket/UAC.EverythingToolbar.json, Paxxs/Cluttered-bucket, 1
 bucket/UAC.HashTab.json, Paxxs/Cluttered-bucket, 0
@@ -3016,7 +3017,7 @@ bucket/bookget.json, hoilc/scoop-lemon, 1
 bucket/bookhunter.json, ygguorun/scoop-bucket, 1
 bucket/bookstack.json, SayCV/scoop-cvp, 1
 bucket/bookxnote.json, hoilc/scoop-lemon, 0
-bucket/boom.json, hoilc/scoop-lemon, 0
+bucket/boom.json, dodorz/scoop, 0
 bucket/boomerang.json, TheCjw/scoop-retools, 1
 bucket/boon.json, hoilc/scoop-lemon, 1
 bucket/boost-msvc142.json, ScoopInstaller/Versions, 0
@@ -4688,7 +4689,7 @@ bucket/eclipse-sumo.json, ScoopInstaller/Extras, 0
 bucket/eclipse-testing.json, ScoopInstaller/Extras, 0
 bucket/ecloud.json, echoiron/echo-scoop, 0
 bucket/ecode.json, dodorz/scoop, 1
-bucket/ecopaste.json, hoilc/scoop-lemon, 1
+bucket/ecopaste.json, DoveBoy/Apps, 1
 bucket/ecspresso.json, ScoopInstaller/Main, 1
 bucket/ect.json, ScoopInstaller/Main, 1
 bucket/ecwolf.json, Calinou/scoop-games, 0
@@ -5998,7 +5999,7 @@ bucket/goland.json, ScoopInstaller/Extras, 1
 bucket/golang.json, kiennq/scoop-misc, 0
 bucket/golangci-lint.json, ScoopInstaller/Main, 1
 bucket/golazo.json, hoilc/scoop-lemon, 1
-bucket/goldendict-ng.json, cc713/ownscoop, 1
+bucket/goldendict-ng.json, ivaquero/scoopet, 1
 bucket/goldendict.json, ScoopInstaller/Extras, 1
 bucket/golly.json, Calinou/scoop-games, 0
 bucket/gom-player-plus.json, mo-san/scoop-bucket, 0
@@ -6204,7 +6205,7 @@ bucket/gsudo-x.json, kiennq/scoop-misc, 1
 bucket/gsudo.json, ScoopInstaller/Main, 1
 bucket/gsutil.json, hoilc/scoop-lemon, 0
 bucket/gtk-runtime.json, Weidows-projects/scoop-3rd, 0
-bucket/gtk-sharp-libs.json, hoilc/scoop-lemon, 0
+bucket/gtk-sharp-libs.json, hoilc/scoop-lemon, 1
 bucket/gtk-sharp.json, ScoopInstaller/Extras, 1
 bucket/gtoolkit.json, ScoopInstaller/Extras, 1
 bucket/gtools.json, ScoopInstaller/Extras, 0
@@ -7466,6 +7467,7 @@ bucket/kvirc.json, hoilc/scoop-lemon, 1
 bucket/kwmusic-cvp.json, SayCV/scoop-cvp, 1
 bucket/kwmusic.json, scoopcn/scoopcn, 0
 bucket/kwok.json, hoilc/scoop-lemon, 1
+bucket/kwt.json, cderv/r-bucket, 1
 bucket/kyverno-cli.json, ScoopInstaller/Main, 1
 bucket/kzip.json, hoilc/scoop-lemon, 0
 bucket/l4d2modmanager.json, Calinou/scoop-games, 0
@@ -8210,7 +8212,7 @@ bucket/mdlt.json, MCOfficer/scoop-bucket, 1
 bucket/mdnote.json, hoilc/scoop-lemon, 1
 bucket/mdnsview.json, ScoopInstaller/Nirsoft, 0
 bucket/mdq.json, ScoopInstaller/Main, 1
-bucket/mdr.json, naderi/scoop-bucket, 1
+bucket/mdr.json, dodorz/scoop, 1
 bucket/mdschema.json, hoilc/scoop-lemon, 1
 bucket/mdsf.json, hoilc/scoop-lemon, 1
 bucket/mdsilo.json, hoilc/scoop-lemon, 1
@@ -9357,7 +9359,7 @@ bucket/oculante.json, ScoopInstaller/Extras, 1
 bucket/oda-file-converter.json, hoilc/scoop-lemon, 0
 bucket/odamex.json, Calinou/scoop-games, 0
 bucket/odbc2parquet.json, ScoopInstaller/Main, 1
-bucket/odfe-cli.json, hoilc/scoop-lemon, 0
+bucket/odfe-cli.json, hoilc/scoop-lemon, 1
 bucket/odict.json, ScoopInstaller/Extras, 1
 bucket/odiff.json, hoilc/scoop-lemon, 1
 bucket/odin-dev.json, ScoopInstaller/Versions, 1
@@ -11024,7 +11026,7 @@ bucket/qpdf.json, ScoopInstaller/Main, 1
 bucket/qplayer-portable.json, DoveBoy/Apps, 1
 bucket/qplayer.json, DoveBoy/Apps, 1
 bucket/qpress.json, hoilc/scoop-lemon, 0
-bucket/qq-nt.json, ScoopInstaller/Extras, 0
+bucket/qq-nt.json, akirco/aki-apps, 0
 bucket/qq-patch.json, SayCV/scoop-cvp, 1
 bucket/qq.json, ScoopInstaller/Extras, 0
 bucket/qqgame.json, DoveBoy/Apps, 0
@@ -12620,7 +12622,7 @@ bucket/steganographiergui.json, hoilc/scoop-lemon, 1
 bucket/steghide.json, hoilc/scoop-lemon, 0
 bucket/stegify.json, hoilc/scoop-lemon, 1
 bucket/stegsnow.json, hoilc/scoop-lemon, 0
-bucket/stegsolve.json, hoilc/scoop-lemon, 0
+bucket/stegsolve.json, hoilc/scoop-lemon, 1
 bucket/stella.json, Calinou/scoop-games, 1
 bucket/stellar-cli.json, hoilc/scoop-lemon, 1
 bucket/stellarium.json, ScoopInstaller/Extras, 1
