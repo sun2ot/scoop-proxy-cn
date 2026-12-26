@@ -3479,7 +3479,7 @@ bucket/clash-for-windows.json, amorphobia/siku, 0
 bucket/clash-lite.json, hu3rror/scoop-muggle, 1
 bucket/clash-mi.json, ivaquero/scoopet, 1
 bucket/clash-mini.json, DoveBoy/Apps, 1
-bucket/clash-nyanpasu-nightly.json, hu3rror/scoop-muggle, 1
+bucket/clash-nyanpasu-nightly.json, hoilc/scoop-lemon, 1
 bucket/clash-nyanpasu-portable.json, DoveBoy/Apps, 1
 bucket/clash-nyanpasu.json, ScoopInstaller/Extras, 1
 bucket/clash-party-portable.json, DoveBoy/Apps, 1
@@ -3918,7 +3918,7 @@ bucket/crystaldiskinfo-shizuku-edition.json, chawyehsu/dorado, 0
 bucket/crystaldiskinfo-shizuku.json, aoisummer/scoop-bucket, 0
 bucket/crystaldiskinfo.json, ScoopInstaller/Extras, 0
 bucket/crystaldiskmark-aoi-edition.json, chawyehsu/dorado, 0
-bucket/crystaldiskmark-aoi.json, AkariiinMKII/Scoop4kariiin, 0
+bucket/crystaldiskmark-aoi.json, aoisummer/scoop-bucket, 0
 bucket/crystaldiskmark-shizuku-edition.json, chawyehsu/dorado, 0
 bucket/crystaldiskmark-shizuku.json, aoisummer/scoop-bucket, 0
 bucket/crystaldiskmark.json, ScoopInstaller/Extras, 0
@@ -4593,7 +4593,7 @@ bucket/duckdns.json, ScoopInstaller/Extras, 1
 bucket/duckling.json, hoilc/scoop-lemon, 1
 bucket/duckscript.json, hoilc/scoop-lemon, 1
 bucket/duckstation-preview.json, Calinou/scoop-games, 1
-bucket/duckstation.json, Calinou/scoop-games, 1
+bucket/duckstation.json, borger/scoop-emulators, 1
 bucket/dudesuite.json, ViCrack/scoop-bucket, 1
 bucket/duelyst.json, Calinou/scoop-games, 1
 bucket/duf.json, ScoopInstaller/Main, 1
@@ -6422,7 +6422,7 @@ bucket/hongdown.json, ScoopInstaller/Extras, 1
 bucket/hongguo-desktop-a312354805.json, DoveBoy/Apps, 1
 bucket/hongguo-desktop-dddmiku.json, DoveBoy/Apps, 1
 bucket/hongguo-desktop-it00021hot.json, DoveBoy/Apps, 1
-bucket/hongguo-drama.json, hu3rror/scoop-muggle, 1
+bucket/hongguo-drama.json, DoveBoy/Apps, 1
 bucket/hongguo-manju-desktop.json, DoveBoy/Apps, 1
 bucket/hongguo-open-player.json, DoveBoy/Apps, 1
 bucket/hongguo-player.json, DoveBoy/Apps, 1
@@ -7887,6 +7887,7 @@ bucket/locate.json, naderi/scoop-bucket, 0
 bucket/lock-cursor-tools.json, hoilc/scoop-lemon, 0
 bucket/lockhunter-np.json, ScoopInstaller/Nonportable, 0
 bucket/lockhunter.json, ScoopInstaller/Extras, 1
+bucket/lody.json, hu3rror/scoop-muggle, 0
 bucket/loft.json, ScoopInstaller/Main, 1
 bucket/logbert.json, ScoopInstaller/Extras, 1
 bucket/logbook-ex.json, Darkatse/Scoop-KanColle, 1
@@ -9031,7 +9032,7 @@ bucket/netcoredbg.json, ScoopInstaller/Main, 1
 bucket/neteasemusic-cvp.json, SayCV/scoop-cvp, 1
 bucket/neteasemusic.json, chawyehsu/dorado, 0
 bucket/neteasepopo.json, kkzzhizhou/scoop-zapps, 0
-bucket/neteaseuu.json, chawyehsu/dorado, 0
+bucket/neteaseuu.json, DoveBoy/Apps, 0
 bucket/neteaseuuvoice.json, chawyehsu/dorado, 0
 bucket/netfetch.json, aliesbelik/poldi, 1
 bucket/netflix-verify.json, ygguorun/scoop-bucket, 1
@@ -9967,7 +9968,7 @@ bucket/pgroll.json, ScoopInstaller/Main, 1
 bucket/pgstream.json, ScoopInstaller/Main, 1
 bucket/pgtui.json, hoilc/scoop-lemon, 0
 bucket/pgweb.json, aliesbelik/poldi, 1
-bucket/phantomjs.json, ScoopInstaller/Main, 0
+bucket/phantomjs.json, akirco/aki-apps, 0
 bucket/phantomjs19.json, ScoopInstaller/Versions, 0
 bucket/phiola.json, naderi/scoop-bucket, 1
 bucket/phira.json, hoilc/scoop-lemon, 1
@@ -11512,7 +11513,7 @@ bucket/rla.json, hoilc/scoop-lemon, 1
 bucket/rmaa.json, hoilc/scoop-lemon, 0
 bucket/rmcp-openapi-server.json, hoilc/scoop-lemon, 1
 bucket/rmedir.json, hoilc/scoop-lemon, 0
-bucket/rmg.json, Calinou/scoop-games, 1
+bucket/rmg.json, borger/scoop-emulators, 1
 bucket/rmux.json, hoilc/scoop-lemon, 1
 bucket/rmx.json, ViCrack/scoop-bucket, 1
 bucket/rmz.json, hoilc/scoop-lemon, 1
