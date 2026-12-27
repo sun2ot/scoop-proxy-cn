@@ -1,13 +1,13 @@
 {
-  "version": "7.3.0.261208",
+  "version": "8.0.1.261226",
   "description": "拒绝臃肿，回归纯粹的快速启动工具",
   "homepage": "https://t.arae.cc/p-25933/",
   "license": "Freeware",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/25H/MayeNano/releases/download/7.3.0.261208/MayeNano-7.3.0.261208.zip",
-      "extract_dir": "MayeNano-7.3.0.261208",
-      "hash": "03e8e977cfdd55500e96f62337a83f2a0ca9aa1a0e71768a7a620edbff9dbe93"
+      "url": "https://ghproxy.085404.xyz/https://github.com/25H/MayeNano/releases/download/8.0.1.261226/MayeNano-8.0.1.261226.zip",
+      "extract_dir": "MayeNano-8.0.1.261226",
+      "hash": "4ac76e3072d4877946a72afe7b5446737268a7b1afe384150de63e0cdf41727f"
     }
   },
   "shortcuts": [
