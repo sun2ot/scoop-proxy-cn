@@ -1,12 +1,8 @@
 {
   "version": "0.10.0",
-  "description": "现代 Windows 任务管理器, 进程/性能/服务/启动项/网络连接与历史回溯",
+  "description": "A modern task manager for Windows, built with Rust and GPUI Kit. | 现代 Windows 任务管理器",
   "homepage": "https://argustask.com",
   "license": "AGPL-3.0-or-later",
-  "notes": [
-    "免安装版不支持应用内更新, 升级请使用 'scoop update argus' .",
-    "可选特权服务与硬件传感器需在设置中单独授权安装 (会申请管理员权限) ."
-  ],
   "architecture": {
     "64bit": {
       "url": "https://ghproxy.085404.xyz/https://github.com/Ray-lea/Argus/releases/download/v0.10.0/Argus_0.10.0_x64.exe#/Argus.exe",
@@ -29,8 +25,7 @@
       }
     },
     "hash": {
-      "url": "$baseurl/SHA256SUMS.txt",
-      "regex": "([a-fA-F0-9]{64})\\s+\\*Argus_$version_x64\\.exe"
+      "url": "$baseurl/SHA256SUMS.txt"
     }
   }
 }

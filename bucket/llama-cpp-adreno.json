@@ -1,17 +1,17 @@
 {
   "##": "The 64-bit version is just a placeholder to pass CI checks.",
-  "version": "b13740",
+  "version": "b13792",
   "description": "(OpenCL Backend for Qualcomm Adreno GPU) llama.cpp enables LLM inference with minimal setup and state-of-the-art performance on a wide range of hardware.",
   "homepage": "https://github.com/ggml-org/llama.cpp",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/ggml-org/llama.cpp/releases/download/b13740/llama-b13740-bin-win-cpu-x64.zip",
-      "hash": "5fc0537b356147381349d69fdfbb1fff3530669b38c3c9d992ccb17a0314a5e2"
+      "url": "https://ghproxy.085404.xyz/https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-cpu-x64.zip",
+      "hash": "1e39b545b983fac538987761af0f28989606d8886d16d9f82e7e79c3afeec4eb"
     },
     "arm64": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/ggml-org/llama.cpp/releases/download/b13740/llama-b13740-bin-win-opencl-adreno-arm64.zip",
-      "hash": "2fbedf4b4ef71075a851d452e2edc9b6060fdeff70d32699f9e4d805a1363918"
+      "url": "https://ghproxy.085404.xyz/https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-opencl-adreno-arm64.zip",
+      "hash": "ebfbcaaba32648c3e5dccaa66fa810ef11193466c7f74b43be26c8bfbebb58ea"
     }
   },
   "bin": [
