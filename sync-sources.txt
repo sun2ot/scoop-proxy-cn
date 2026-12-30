@@ -450,6 +450,7 @@ bucket/Dexios.json, brian6932/dank-scoop, 1
 bucket/DexiosGUI.json, brian6932/dank-scoop, 1
 bucket/Dexpot.json, dodorz/scoop, 0
 bucket/DiagramDesigner.json, dodorz/scoop, 0
+bucket/DiffCode.json, dodorz/scoop, 1
 bucket/Diffuse.json, dodorz/scoop, 0
 bucket/Digital-Rights-Activation-Tools.json, Paxxs/Cluttered-bucket, 0
 bucket/DigitalMate2D.json, Weidows-projects/scoop-3rd, 1
@@ -2339,7 +2340,7 @@ bucket/anime4kcpp-gui.json, hoilc/scoop-lemon, 1
 bucket/animeflow.json, hoilc/scoop-lemon, 1
 bucket/animeko-alpha.json, hu3rror/scoop-muggle, 1
 bucket/animeko-pre.json, DoveBoy/Apps, 1
-bucket/animeko.json, chawyehsu/dorado, 1
+bucket/animeko.json, hoilc/scoop-lemon, 0
 bucket/anki-np.json, ScoopInstaller/Nonportable, 1
 bucket/anki-with-sync.json, kkzzhizhou/scoop-zapps, 1
 bucket/anki.json, ScoopInstaller/Extras, 1
@@ -2883,7 +2884,7 @@ bucket/biliTickerBuy.json, Weidows-projects/scoop-3rd, 1
 bucket/bilibili-backup.json, Weidows-projects/scoop-3rd, 1
 bucket/bilibili-desktop.json, amorphobia/siku, 0
 bucket/bilibili-live-record-downloader.json, hoilc/scoop-lemon, 1
-bucket/bilibili-livehime.json, chawyehsu/dorado, 0
+bucket/bilibili-livehime.json, akirco/aki-apps, 0
 bucket/bilibili-manga-downloader.json, DoveBoy/Apps, 1
 bucket/bilibili-manga-watermark-remover.json, hoilc/scoop-lemon, 1
 bucket/bilibili-toolkit.json, batkiz/backit, 1
@@ -3089,6 +3090,7 @@ bucket/browsertools.json, ScoopInstaller/Nirsoft, 0
 bucket/browsh.json, chawyehsu/dorado, 1
 bucket/browsinghistoryview.json, ScoopInstaller/Nirsoft, 0
 bucket/bruno.json, ScoopInstaller/Extras, 1
+bucket/brush.json, ScoopInstaller/Main, 1
 bucket/brutus.json, hoilc/scoop-lemon, 1
 bucket/brynhildr.json, jfut/scoop-jfut, 0
 bucket/bs-manager.json, Deide/deide-bucket, 1
@@ -4702,7 +4704,7 @@ bucket/ecspresso.json, ScoopInstaller/Main, 1
 bucket/ect.json, ScoopInstaller/Main, 1
 bucket/ecwolf.json, Calinou/scoop-games, 0
 bucket/ed-market-connector.json, mo-san/scoop-bucket, 1
-bucket/eden-nightly.json, Calinou/scoop-games, 0
+bucket/eden-nightly.json, borger/scoop-emulators, 0
 bucket/eden.json, Calinou/scoop-games, 0
 bucket/edex-ui.json, ScoopInstaller/Extras, 1
 bucket/edge-TTS-record.json, dodorz/scoop, 0
@@ -9264,7 +9266,7 @@ bucket/ntrace-core.json, DoveBoy/Apps, 1
 bucket/ntrace-dev.json, DoveBoy/Apps, 1
 bucket/ntsc-rs.json, ScoopInstaller/Extras, 1
 bucket/nttrace.json, hoilc/scoop-lemon, 1
-bucket/ntttcp.json, hoilc/scoop-lemon, 1
+bucket/ntttcp.json, ScoopInstaller/Main, 1
 bucket/nu.json, ScoopInstaller/Main, 1
 bucket/nub.json, ScoopInstaller/Main, 1
 bucket/nuclear.json, ScoopInstaller/Extras, 1
@@ -9881,7 +9883,7 @@ bucket/pcregrep.json, ScoopInstaller/Main, 0
 bucket/pcstory.json, Weidows-projects/scoop-3rd, 0
 bucket/pcsx2-avx2-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-avx2-vxwidgets.json, hermanjustnu/scoop-emulators, 1
-bucket/pcsx2-dev.json, Calinou/scoop-games, 1
+bucket/pcsx2-dev.json, borger/scoop-emulators, 1
 bucket/pcsx2-sse4-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-sse4-vxwidgets.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2.json, Deide/deide-bucket, 1
@@ -10693,7 +10695,7 @@ bucket/ppee.json, hoilc/scoop-lemon, 0
 bucket/ppftpd.json, hoilc/scoop-lemon, 0
 bucket/pping.json, wzv5/ScoopBucket, 1
 bucket/ppink.json, ScoopInstaller/Extras, 1
-bucket/ppsspp-dev.json, borger/scoop-emulators, 0
+bucket/ppsspp-dev.json, Calinou/scoop-games, 0
 bucket/ppsspp.json, Calinou/scoop-games, 0
 bucket/pqcscan.json, hoilc/scoop-lemon, 1
 bucket/pqrs.json, hoilc/scoop-lemon, 1
@@ -11564,7 +11566,7 @@ bucket/rovr.json, aliesbelik/poldi, 1
 bucket/roxctl.json, hoilc/scoop-lemon, 0
 bucket/royalts.json, hoilc/scoop-lemon, 0
 bucket/rozi.json, iquiw/scoop-bucket, 1
-bucket/rpcs3.json, Calinou/scoop-games, 1
+bucket/rpcs3.json, borger/scoop-emulators, 1
 bucket/rpg-cli.json, hoilc/scoop-lemon, 1
 bucket/rpgm-decrypt.json, cc713/ownscoop, 1
 bucket/rpgmakerdecrypter.json, hoilc/scoop-lemon, 1
@@ -12411,6 +12413,7 @@ bucket/sourcegit.json, ScoopInstaller/Extras, 1
 bucket/sourcegraph-cli.json, ScoopInstaller/Main, 1
 bucket/sourcetrail.json, ScoopInstaller/Extras, 1
 bucket/sourcetree.json, ScoopInstaller/Extras, 0
+bucket/sox-ng.json, ScoopInstaller/Main, 0
 bucket/sox.json, ScoopInstaller/Main, 0
 bucket/sozi.json, ScoopInstaller/Extras, 1
 bucket/space-cli.json, hoilc/scoop-lemon, 1
@@ -13082,7 +13085,7 @@ bucket/termsonic.json, hoilc/scoop-lemon, 0
 bucket/termsvg.json, brian6932/dank-scoop, 1
 bucket/termusic.json, ScoopInstaller/Main, 1
 bucket/tern-subtitle-file-translator.json, ScoopInstaller/Extras, 1
-bucket/tern.json, dodorz/scoop, 1
+bucket/tern.json, ScoopInstaller/Extras, 1
 bucket/terraform-docs.json, ScoopInstaller/Main, 1
 bucket/terraform-ls.json, ScoopInstaller/Main, 0
 bucket/terraform-mcp-server.json, hoilc/scoop-lemon, 0
@@ -13374,7 +13377,7 @@ bucket/translumo.json, DoveBoy/Apps, 1
 bucket/transmission-cli.json, ScoopInstaller/Main, 1
 bucket/transmission-portapps.json, Velgus/Scoop-Portapps, 1
 bucket/transmission.json, ScoopInstaller/Extras, 1
-bucket/trash.json, chawyehsu/dorado, 1
+bucket/trash.json, dodorz/scoop, 1
 bucket/trashy.json, ScoopInstaller/Main, 1
 bucket/tray-monitor.json, hoilc/scoop-lemon, 1
 bucket/traychrome.json, hoilc/scoop-lemon, 1
@@ -13921,7 +13924,7 @@ bucket/visualboyadvance-m.json, Calinou/scoop-games, 1
 bucket/visualc.json, ScoopInstaller/Extras, 0
 bucket/visualgdb.json, SayCV/scoop-cvp, 0
 bucket/visualvm.json, ScoopInstaller/Java, 1
-bucket/vita3k.json, borger/scoop-emulators, 1
+bucket/vita3k.json, Calinou/scoop-games, 1
 bucket/vitality-wallpaper.json, hoilc/scoop-lemon, 0
 bucket/vitomu.json, ScoopInstaller/Extras, 1
 bucket/vitrite.json, ScoopInstaller/Extras, 0
