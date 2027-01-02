@@ -1366,7 +1366,7 @@ bucket/QScreen.json, dodorz/scoop, 1
 bucket/QTranslate.json, dodorz/scoop, 0
 bucket/QiDian.json, kkzzhizhou/scoop-zapps, 0
 bucket/QianWen.json, dodorz/scoop, 0
-bucket/Qoder.json, akirco/aki-apps, 0
+bucket/Qoder.json, dodorz/scoop, 0
 bucket/QoderCN.json, dodorz/scoop, 0
 bucket/QoderWork.json, dodorz/scoop, 0
 bucket/QtDesigner.json, zhoujin7/tomato, 1
@@ -2338,7 +2338,7 @@ bucket/anime4kcpp-gui.json, hoilc/scoop-lemon, 1
 bucket/animeflow.json, hoilc/scoop-lemon, 1
 bucket/animeko-alpha.json, hu3rror/scoop-muggle, 1
 bucket/animeko-pre.json, DoveBoy/Apps, 1
-bucket/animeko.json, chawyehsu/dorado, 1
+bucket/animeko.json, hoilc/scoop-lemon, 0
 bucket/anki-np.json, ScoopInstaller/Nonportable, 1
 bucket/anki-with-sync.json, kkzzhizhou/scoop-zapps, 1
 bucket/anki.json, ScoopInstaller/Extras, 1
@@ -2538,7 +2538,7 @@ bucket/ast-bro.json, hoilc/scoop-lemon, 1
 bucket/ast-grep.json, ScoopInstaller/Main, 1
 bucket/astro-cli.json, hoilc/scoop-lemon, 1
 bucket/astrogrep.json, ScoopInstaller/Extras, 1
-bucket/astroterm.json, hoilc/scoop-lemon, 1
+bucket/astroterm.json, ScoopInstaller/Main, 1
 bucket/astyle.json, ScoopInstaller/Main, 0
 bucket/asuite.json, ScoopInstaller/Extras, 0
 bucket/atac.json, ScoopInstaller/Main, 1
@@ -3484,7 +3484,7 @@ bucket/clash-for-windows.json, amorphobia/siku, 0
 bucket/clash-lite.json, hu3rror/scoop-muggle, 1
 bucket/clash-mi.json, ivaquero/scoopet, 1
 bucket/clash-mini.json, DoveBoy/Apps, 1
-bucket/clash-nyanpasu-nightly.json, hoilc/scoop-lemon, 1
+bucket/clash-nyanpasu-nightly.json, hu3rror/scoop-muggle, 1
 bucket/clash-nyanpasu-portable.json, DoveBoy/Apps, 1
 bucket/clash-nyanpasu.json, ScoopInstaller/Extras, 1
 bucket/clash-party-portable.json, DoveBoy/Apps, 1
@@ -4598,7 +4598,7 @@ bucket/duckdb.json, ScoopInstaller/Main, 1
 bucket/duckdns.json, ScoopInstaller/Extras, 1
 bucket/duckling.json, hoilc/scoop-lemon, 1
 bucket/duckscript.json, hoilc/scoop-lemon, 1
-bucket/duckstation-preview.json, Calinou/scoop-games, 1
+bucket/duckstation-preview.json, borger/scoop-emulators, 1
 bucket/duckstation.json, Calinou/scoop-games, 1
 bucket/dudesuite.json, ViCrack/scoop-bucket, 1
 bucket/duelyst.json, Calinou/scoop-games, 1
@@ -4713,7 +4713,6 @@ bucket/edge-portable-dev.json, naderi/scoop-bucket, 0
 bucket/edge-portable.json, naderi/scoop-bucket, 0
 bucket/edge.json, echoiron/echo-scoop, 0
 bucket/edgecookiesview.json, ScoopInstaller/Nirsoft, 0
-bucket/edgedb.json, ScoopInstaller/Main, 0
 bucket/edgedriver-canary.json, ScoopInstaller/Versions, 0
 bucket/edgedriver-dev.json, ScoopInstaller/Versions, 0
 bucket/edgedriver-legacy.json, ScoopInstaller/Versions, 0
@@ -6431,7 +6430,7 @@ bucket/hongdown.json, ScoopInstaller/Extras, 1
 bucket/hongguo-desktop-a312354805.json, DoveBoy/Apps, 1
 bucket/hongguo-desktop-dddmiku.json, DoveBoy/Apps, 1
 bucket/hongguo-desktop-it00021hot.json, DoveBoy/Apps, 1
-bucket/hongguo-drama.json, hu3rror/scoop-muggle, 1
+bucket/hongguo-drama.json, DoveBoy/Apps, 1
 bucket/hongguo-manju-desktop.json, DoveBoy/Apps, 1
 bucket/hongguo-open-player.json, DoveBoy/Apps, 1
 bucket/hongguo-player.json, DoveBoy/Apps, 1
@@ -6675,7 +6674,7 @@ bucket/imdone.json, ScoopInstaller/Extras, 0
 bucket/imessage-exporter.json, hoilc/scoop-lemon, 1
 bucket/imewlconverter.json, hu3rror/scoop-muggle, 1
 bucket/imfile-portable.json, DoveBoy/Apps, 1
-bucket/imfile.json, naderi/scoop-bucket, 1
+bucket/imfile.json, DoveBoy/Apps, 1
 bucket/imgbrd-grabber.json, cc713/ownscoop, 1
 bucket/imgburn.ja.json, jfut/scoop-jfut, 0
 bucket/imgburn.json, ScoopInstaller/Extras, 1
@@ -8690,7 +8689,6 @@ bucket/mosdns-cn.json, chawyehsu/dorado, 1
 bucket/mosdns.json, chawyehsu/dorado, 1
 bucket/mosh-client.json, ScoopInstaller/Main, 1
 bucket/mosquitto.json, ScoopInstaller/Main, 0
-bucket/motrix-next.json, ScoopInstaller/Extras, 1
 bucket/motrix-pre.json, ScoopInstaller/Versions, 1
 bucket/motrix.json, ScoopInstaller/Extras, 1
 bucket/motty.json, ScoopInstaller/Extras, 1
@@ -8732,7 +8730,6 @@ bucket/mpg123.json, ScoopInstaller/Main, 0
 bucket/mplayer.json, ScoopInstaller/Extras, 0
 bucket/mpls.json, ScoopInstaller/Extras, 1
 bucket/mpress.json, ScoopInstaller/Extras, 1
-bucket/mprocs.json, ScoopInstaller/Main, 1
 bucket/mps-dcdcdesigner.json, SayCV/scoop-cvp, 0
 bucket/mps-eap.json, ScoopInstaller/Versions, 1
 bucket/mps-virtual-bench-pro.json, SayCV/scoop-cvp, 0
@@ -8904,6 +8901,7 @@ bucket/mykeymap.json, hoilc/scoop-lemon, 1
 bucket/mylastsearch.json, ScoopInstaller/Nirsoft, 0
 bucket/mynoteskeeper.json, hoilc/scoop-lemon, 0
 bucket/mypaint.json, ScoopInstaller/Extras, 1
+bucket/myplayergo.json, hoilc/scoop-lemon, 1
 bucket/mypy-extensions-py.json, TheRandomLabs/Scoop-Python, 1
 bucket/mypy-py.json, TheRandomLabs/Scoop-Python, 1
 bucket/myqrcodescanner.json, hoilc/scoop-lemon, 1
@@ -9919,6 +9917,7 @@ bucket/pdfpatcher.json, hoilc/scoop-lemon, 0
 bucket/pdfqfz.json, DoveBoy/Apps, 1
 bucket/pdfsam-visual.json, ScoopInstaller/Extras, 1
 bucket/pdfsam.json, ScoopInstaller/Extras, 1
+bucket/pdfscalpel.json, hoilc/scoop-lemon, 1
 bucket/pdfshaper.json, echoiron/echo-scoop, 0
 bucket/pdfsizeopt.json, SayCV/scoop-cvp, 1
 bucket/pdfstitcher.json, hoilc/scoop-lemon, 1
@@ -12123,7 +12122,7 @@ bucket/shfmt.json, ScoopInstaller/Main, 1
 bucket/shh.json, littleli/scoop-clojure, 1
 bucket/shiba.json, ScoopInstaller/Extras, 1
 bucket/shim.json, ScoopInstaller/Main, 1
-bucket/shimmy.json, hoilc/scoop-lemon, 1
+bucket/shimmy.json, dodorz/scoop, 1
 bucket/shimo.json, akirco/aki-apps, 0
 bucket/shinyproxy.json, ScoopInstaller/Main, 0
 bucket/shion.json, Weidows-projects/scoop-3rd, 1
@@ -13929,7 +13928,7 @@ bucket/visualboyadvance-m.json, Calinou/scoop-games, 1
 bucket/visualc.json, ScoopInstaller/Extras, 0
 bucket/visualgdb.json, SayCV/scoop-cvp, 0
 bucket/visualvm.json, ScoopInstaller/Java, 1
-bucket/vita3k.json, borger/scoop-emulators, 1
+bucket/vita3k.json, Calinou/scoop-games, 1
 bucket/vitality-wallpaper.json, hoilc/scoop-lemon, 0
 bucket/vitomu.json, ScoopInstaller/Extras, 1
 bucket/vitrite.json, ScoopInstaller/Extras, 0
@@ -14660,7 +14659,7 @@ bucket/xelitan-pdf-reader.json, hoilc/scoop-lemon, 0
 bucket/xemu-dev.json, Calinou/scoop-games, 1
 bucket/xemu.json, Calinou/scoop-games, 1
 bucket/xenia-canary.json, Calinou/scoop-games, 1
-bucket/xenia-edge.json, Calinou/scoop-games, 1
+bucket/xenia-edge.json, borger/scoop-emulators, 1
 bucket/xenia.json, Calinou/scoop-games, 1
 bucket/xenos.json, HUMORCE/nuke, 1
 bucket/xenu.json, ScoopInstaller/Extras, 0

@@ -1,8 +1,11 @@
 {
   "version": "1.2.0",
-  "description": "A planetarium for your terminal to explore stars, planets, constellations, and more.",
+  "description": "A terminal-based star map written in C. Displays real-time positions of stars, planets, constellations, and more, rendered in ASCII.",
   "homepage": "https://github.com/da-luce/astroterm",
   "license": "MIT",
+  "suggest": {
+    "vcredist": "extras/vcredist2022"
+  },
   "architecture": {
     "64bit": {
       "url": "https://ghproxy.085404.xyz/https://github.com/da-luce/astroterm/releases/download/v1.2.0/astroterm-win-x86_64.exe#/astroterm.exe",

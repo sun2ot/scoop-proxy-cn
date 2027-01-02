@@ -1,12 +1,12 @@
 {
-  "version": "4.18.0",
+  "version": "4.19.1",
   "description": "An app to download novels from online sources and generate e-books.",
   "homepage": "https://github.com/dipu-bd/lightnovel-crawler",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://ghproxy.085404.xyz/https://github.com/dipu-bd/lightnovel-crawler/releases/download/v4.18.0/lncrawl.exe",
-      "hash": "dcb20db2a15dae93b87ce347c81eb8072f30001f5493bcc4e27e263402f5a540"
+      "url": "https://ghproxy.085404.xyz/https://github.com/dipu-bd/lightnovel-crawler/releases/download/v4.19.1/lncrawl.exe",
+      "hash": "97c6579a87e17dc80e8b10900e0641faf051bb8c7076df0a744ae2402b33cc3f"
     }
   },
   "bin": [
